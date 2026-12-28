@@ -1,0 +1,38 @@
+#include<iostream>
+using namespace std;
+
+double current(double volt, double resistance){
+    return volt/resistance;
+}
+
+double power(double volt, double current){
+    return volt*current;
+}
+
+int fibo(int n){
+    if(n<=1) return n;
+    return fibo(n-1) + fibo(n-2);
+}
+
+int main(){
+    double v, r;
+    cout << "Please enter volt : ";
+    cin >> v;
+    cout << "Please enter Ohm : ";
+    cin >> r;
+
+    double i;
+    i = current(v, r);
+    cout << "The Current is : " << i << endl;
+
+    double p;
+    p = power(v, i);
+    cout << "The Power is : " << p << endl;
+
+    int n;
+    cout << "Please enter n for Fibonacci : ";
+    cin >> n;
+    cout << "The Fibonacci is : " << fibo(n) << endl;
+
+    return 0;
+}
