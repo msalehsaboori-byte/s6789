@@ -1,0 +1,30 @@
+#include<iostream>
+#include<ionmanip>
+using namespace std;
+int main(){
+    int option ;
+    double r {},v{},i;
+    while((cout >>"please enter the option!option" option)) && ((cin>>option)){
+        cout << "plese enter the resister";
+        cin >> r;
+        cout << "plese enter the volte";
+        cin >> v;
+        i=v/r;
+        cout << "the amper is:"<< i << "\n";
+
+      
+
+    }
+        
+        if(option==1){
+
+            cout <<"we terminate the infiite loop\n";
+            break;
+        }
+
+
+
+    }
+
+
+}
